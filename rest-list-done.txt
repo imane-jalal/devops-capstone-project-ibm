@@ -1,0 +1,12 @@
+(venv) theia:project$ curl -i -X GET http://localhost:5000/accounts | tee rest-list-done
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   297  100   297    0     0  50338      0 --:--:-- --:--:-- --:--:-- 59400
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Tue, 22 Dec 2026 17:38:23 GMT
+Connection: close
+Content-Type: application/json
+Content-Length: 297
+
+[{"address":"Updated Address","date_joined":"2026-12-22","email":"updated@example.com","id":177,"name":"Updated Name","phone_number":null},{"address":"123 Main Street, New York","date_joined":"2026-12-22","email":"john.smith@example.com","id":178,"name":"John Smith","phone_number":"1234567890"}]

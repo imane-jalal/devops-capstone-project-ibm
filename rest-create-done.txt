@@ -1,0 +1,21 @@
+(venv) theia:project$ curl -i -X POST http://localhost:5000/accounts \
+-H "Content-Type: application/json" \
+-d '{
+  "name": "John Smith",
+  "email": "john.smith@example.com",
+  "address": "123 Main Street, New York",
+  "phone_number": "1234567890"
+}' | tee rest-create-done
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   294  100   157  100   137   8850   7723 --:--:-- --:--:-- --:--:-- 17294
+HTTP/1.1 201 CREATED
+Server: gunicorn
+Date: Tue, 22 Dec 2026 17:35:17 GMT
+Connection: close
+Content-Type: application/json
+Content-Length: 157
+Location: http://localhost:5000/accounts/178
+
+{"address":"123 Main Street, New York","date_joined":"2026-12-22","email":"john.smith@example.com","id":178,"name":"John Smith","phone_number":"1234567890"}
+(venv) theia:project$ 
